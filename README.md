@@ -69,6 +69,18 @@
 `Clean UI` &nbsp; • &nbsp;
 `MERN Stack`
 
+<br><br>
+
+<a href="https://jovac-project-rosy.vercel.app/">
+<img src="https://img.shields.io/badge/🔗%20Live%20Demo-00C2FF?style=for-the-badge">
+</a>
+
+&nbsp;
+
+<a href="https://github.com/harshchaudhary50/Jovac-project">
+<img src="https://img.shields.io/badge/💻%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
 </td>
 </tr>
 </table>
@@ -105,6 +117,22 @@ AI-powered platform that transforms PDFs into intelligent multiple-choice quizze
 
 `Next.js` `FastAPI` `Gemini` `Supabase`
 
+<br>
+
+<div align="center">
+
+<a href="https://quizgens.tech/">
+<img src="https://img.shields.io/badge/🔗%20Live%20Demo-00C2FF?style=for-the-badge">
+</a>
+
+&nbsp;
+
+<a href="https://github.com/madhavjadoun/QuizGenerator">
+<img src="https://img.shields.io/badge/💻%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+</div>
+
 </td>
 
 <td width="50%" valign="top">
@@ -129,6 +157,22 @@ Modern expense management platform focused on simplicity, analytics and producti
 **Built With**
 
 `React` `Node.js` `MongoDB`
+
+<br>
+
+<div align="center">
+
+<a href="https://arthaa.live/">
+<img src="https://img.shields.io/badge/🔗%20Live%20Demo-00C2FF?style=for-the-badge">
+</a>
+
+&nbsp;
+
+<a href="https://github.com/madhavjadoun/Expense_Tracker">
+<img src="https://img.shields.io/badge/💻%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+</div>
 
 </td>
 
@@ -203,6 +247,7 @@ Modern expense management platform focused on simplicity, analytics and producti
 <td align="center">Open Source</td>
 
 </tr>
+
 </table>
 
 </div>
