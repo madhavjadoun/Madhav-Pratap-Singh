@@ -35,27 +35,24 @@
 
 ---
 
-## ⭐ Featured Project
-
-<div align="center">
+## ⭐ Featured Projects
 
 <table>
 <tr>
-<td align="center" width="100%">
+
+<td width="50%" valign="top" align="center">
 
 <br>
 
-# 📝 NoteX
+### 📝 NoteX
 
-### AI-powered notes generator for smarter and faster learning
-
-<br>
+AI-powered notes generator for smarter and faster learning.
 
 <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb" alt="Tech">
 
 <br><br>
 
-`AI Note Generation` &nbsp;•&nbsp; `Smart Summaries` &nbsp;•&nbsp; `Clean UI` &nbsp;•&nbsp; `MERN Stack`
+`AI Notes` `Smart Summaries` `Clean UI` `MERN`
 
 <br><br>
 
@@ -70,46 +67,22 @@
 <br><br>
 
 </td>
-</tr>
-</table>
 
-</div>
+<td width="50%" valign="top" align="center">
 
 <br>
 
----
+### 🤖 QuizGens
 
-## 💻 More Projects
+Transforms PDFs into intelligent MCQ quizzes using semantic retrieval and Google Gemini.
 
-<table>
-<tr>
+<img src="https://skillicons.dev/icons?i=nextjs,fastapi,supabase,python" alt="Tech">
 
-<td width="50%" valign="top">
+<br><br>
 
-<div align="center">
+`PDF Processing` `AI MCQs` `AI Chat` `Analytics`
 
-### 🤖 AI Quiz Generator
-
-</div>
-
-AI-powered platform that transforms PDFs into intelligent multiple-choice quizzes using semantic retrieval and Google Gemini.
-
-**Highlights**
-
-- 📄 Smart PDF Processing
-- 🧠 AI MCQ Generation
-- 💬 AI Chat Assistant
-- 🔎 Semantic Retrieval
-- 📊 Quiz Analytics
-- 🔐 Supabase Authentication
-
-**Built With**
-
-`Next.js` `FastAPI` `Gemini` `Supabase`
-
-<br>
-
-<div align="center">
+<br><br>
 
 <a href="https://quizgens.tech/">
 <img src="https://img.shields.io/badge/🔗%20Live%20Demo-00C2FF?style=for-the-badge" alt="Live Demo">
@@ -119,36 +92,30 @@ AI-powered platform that transforms PDFs into intelligent multiple-choice quizze
 <img src="https://img.shields.io/badge/💻%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
 </a>
 
-</div>
+<br><br>
 
 </td>
 
-<td width="50%" valign="top">
+</tr>
+</table>
+
+<br>
+
+---
+
+## 💻 More Projects
 
 <div align="center">
 
 ### 💰 Expense Tracker
 
-</div>
-
 Modern expense management platform focused on simplicity, analytics and productivity.
 
-**Highlights**
+`Analytics Dashboard` `Multi Workspace` `AI Expense Assistant` `Budget Tracking`
 
-- 📊 Analytics Dashboard
-- 💼 Multi Workspace
-- 🤖 AI Expense Assistant
-- 📈 Budget Tracking
-- 🔒 Secure Authentication
-- 📱 Responsive Design
+<img src="https://skillicons.dev/icons?i=react,nodejs,mongodb" alt="Tech">
 
-**Built With**
-
-`React` `Node.js` `MongoDB`
-
-<br>
-
-<div align="center">
+<br><br>
 
 <a href="https://arthaa.live/">
 <img src="https://img.shields.io/badge/🔗%20Live%20Demo-00C2FF?style=for-the-badge" alt="Live Demo">
@@ -159,11 +126,6 @@ Modern expense management platform focused on simplicity, analytics and producti
 </a>
 
 </div>
-
-</td>
-
-</tr>
-</table>
 
 <br>
 
